@@ -2,7 +2,6 @@
 
 Hi `Team 9`,
 
-
 ## Application/Site Idea
 
 A resource for information on holidays around the globe, from all walks of life
@@ -16,12 +15,17 @@ across diverse cultures.
 Hopefully with search features, possibly a random holiday
 'generator' to encourage education and diversity.
 
+## Current Status
 
 - Issues assigned but flexible. Hopefully everyone has something they can
   make a start on.
 
+## Things To Remember
+
 - File naming convention is:  
   `meaningful-hyphenated-names.extension`
+
+## Design Brief
 
 - General design based on https://decemberinmadeira.madeirabelongstoall.com/en/
 - Header with logo/title?
@@ -46,6 +50,8 @@ Hopefully with search features, possibly a random holiday
 - Footer with github links/copyright
 
 ---
+
+## Additional Reminders
 
 - Please add all attribution/credits to the README column in the project board,
   ie:  
